@@ -1,0 +1,12 @@
+services:
+  api:
+    environment:
+      LOG_LEVEL: INFO
+    deploy:
+      resources:
+        limits:
+          cpus: "0.75"
+          memory: 512M
+  web:
+    ports:
+      - "8081:8080"
